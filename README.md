@@ -515,36 +515,9 @@ of this software and associated documentation files...
 ## 👥 Authors & Acknowledgments
 
 ### Main Developer
-**Anupam Mishra** - [GitHub](https://github.com/Anupam2112)
+**Aditya Dev Mishra** - [GitHub](https://github.com/Aditya-2555)
 - *Project Lead & Full-stack Developer(Java)*
 
 
 ---
 
-## 📊 Project Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anupam2112&repo=Student-Attendance-by-Fingerprint-Reader&show_icons=true&theme=radical)
-
-### Repository Metrics
-- **Lines of Code**: ~5,000+
-- **Languages**: Java (60%), C++ (25%), JavaScript (15%)
-- **Test Coverage**: 85%+
-- **Documentation**: Comprehensive
-
----
-
-## 🌟 Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=Anupam2112/Student-Attendance-by-Fingerprint-Reader&type=Date)](https://star-history.com/#Anupam2112/Student-Attendance-by-Fingerprint-Reader&Date)
-
----
-
-<div align="center">
-
-### 💡 Found this project helpful? Give it a ⭐!
-
-**Made with ❤️ for the education community**
-
-[⬆ Back to Top](#-automatic-attendance-system-with-rfid-and-esp32)
-
-</div>
